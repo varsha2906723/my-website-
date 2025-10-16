@@ -3,262 +3,210 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Varsha Dubey | Web Developer</title>
-
+  <title>AI Quiz Web App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <style>
-    /* --------- Global Styles --------- */
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-      font-family: "Poppins", sans-serif;
+      font-family: 'Roboto', sans-serif;
     }
 
     body {
-      background: url('./static/portfiolo/AI image.jpg') no-repeat center center fixed;
-      background-color: #f7f8fa;
-      color: #333;
-      line-height: 1.6;
+      background: url('./static/pictures/AI image.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
     }
 
-    a {
-      text-decoration: none;
-      color: #ff4d6d;
-      transition: 0.3s;
-    }
-
-    a:hover {
-      color: #ff1e4d;
-    }
-
-    /* --------- Header --------- */
     header {
-      background: #0f172a;
-      color: white;
-      text-align: center;
-      padding: 70px 20px;
+      background-color: rgba(29, 88, 106, 0.314);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
     }
 
     header h1 {
-      font-size: 2.5rem;
-      margin-bottom: 10px;
+      color: #00b6fe;
+      font-size: 1.9rem;
+      font-style: oblique;
     }
 
-    header p {
-      font-size: 1.2rem;
-      color: #a5b4fc;
-    }
-
-    /* --------- Navigation --------- */
-    nav {
-      background: #1e293b;
+    nav ul {
+      list-style: none;
       display: flex;
-      justify-content: center;
-      padding: 15px 0;
+      gap: 1.9rem;
     }
 
-    nav a {
-      color: #fff;
-      margin: 0 20px;
-      font-weight: 500;
+    nav ul li a {
+      text-decoration: none;
+      color: #ffffff;
+      transition: color 0.3s;
     }
 
-    nav a:hover {
-      color: #ff4d6d;
+    nav ul li a:hover {
+      color: #3300fe;
     }
 
-    /* --------- Section Styles --------- */
     section {
-      padding: 60px 15%;
+      padding:60px;
+      background-color: rgba(0, 0, 0, 0);
+      margin: 0 ;
+      max-width:900px;
+      border-radius: 10px;
     }
 
-    section h2 {
-      text-align: center;
-      font-size: 2rem;
-      margin-bottom: 40px;
-      color: #0f172a;
-      position: relative;
+    h2 {
+      margin-bottom: 1rem;
+      color: #00f2fe;
+    }
+    
+    .quiz .question {
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
     }
 
-    section h2::after {
-      content: "";
-      width: 60px;
-      height: 4px;
-      background: #ff4d6d;
-      display: block;
-      margin: 10px auto;
-      border-radius: 2px;
+    .quiz .option {
+      background-color: #33333300;
+      padding: 0.8rem;
+      margin-bottom: 0.5rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
     }
 
-    /* --------- About --------- */
-    .about p {
-      font-size: 1.1rem;
-      text-align: center;
-      max-width: 700px;
-      margin: 0 auto;
-      color: #555;
+    .quiz .option:hover {
+      background-color: #444;
     }
 
-    /* --------- Projects --------- */
-    .projects-container {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 30px;
-    }
-
-    .project {
-      background: #fff;
-      border-radius: 15px;
-      padding: 25px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-      transition: 0.3s;
-    }
-
-    .project:hover {
-      transform: translateY(-5px);
-    }
-
-    .project h3 {
-      color: #0f172a;
-      margin-bottom: 10px;
-    }
-
-    .project p {
-      color: #555;
-    }
-
-    /* --------- Skills --------- */
-    .skills-list {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 15px;
-    }
-
-    .skill {
-      background: #ff4d6d;
-      color: #fff;
-      padding: 10px 20px;
-      border-radius: 20px;
-      font-weight: 500;
-      transition: 0.3s;
-    }
-
-    .skill:hover {
-      background: #ff1e4d;
-    }
-
-    /* --------- Contact --------- */
-    .contact p {
-      text-align: center;
-      margin-bottom: 20px;
-    }
-
-    .contact a {
-      background: #0f172a;
-      color: #fff;
-      padding: 12px 25px;
+    .quiz button {
+      margin-top: 1rem;
+      background: #00f2fe;
+      color: #000;
+      font-weight: bold;
+      padding: 0.8rem;
+      border: none;
       border-radius: 8px;
-      display: inline-block;
+      cursor: pointer;
+      transition: background 0.3s;
     }
 
-    .contact a:hover {
-      background: #ff4d6d;
+    .quiz button:hover {
+      background-color: #0c01d4;
     }
 
-    /* --------- Footer --------- */
     footer {
-      background: #0f172a;
-      color: #fff;
       text-align: center;
-      padding: 20px 0;
-      margin-top: 40px;
-    }
-
-    footer p {
-      font-size: 0.9rem;
-    }
-
-    /* --------- Responsive --------- */
-    @media (max-width: 768px) {
-      section {
-        padding: 40px 10%;
-      }
-
-      header h1 {
-        font-size: 2rem;
-      }
-
-      .project {
-        padding: 20px;
-      }
+      padding: 1.5rem;
+      background-color: rgba(0, 0, 0, 0.367);
+      color: #ccc;
+      margin-top: 3rem;
     }
   </style>
 </head>
-
 <body>
-  <!-- Header -->
   <header>
-    <h1>Varsha Dubey</h1>
-    <p>Creative Web Developer</p>
+    <h1>AI Quiz Web App</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#characters">Characters</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#add question">Add Question</a></li>
+        <li><a href="#leaderboard">Leaderboard</a></li>
+        <li><a href="#login">Login</a></li>
+        <li><a href="#signup">Signup</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <!-- Navigation -->
-  <nav>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <section id="about">
+    <h2>About the AI Quiz</h2>
+    <section id="Ai quiz">
+  <h2>About the AI Quiz</h2>
+  
+  <p>
+    This web application is designed to test your fundamental knowledge in Artificial Intelligence. The quiz includes questions related to the history, applications, and technologies used in AI such as machine learning, neural networks, and robotics. It's a great tool for students, enthusiasts, and professionals to assess and enhance their understanding of AI concepts.
+  </p>
+</section>
 
-  <!-- About Section -->
-  <section id="about" class="about">
-    <h2>About Me</h2>
-    <p>
-      Hi, I'm <strong>Varsha Dubey</strong>, a passionate web developer who loves to design and build modern, responsive websites.
-      I specialize in creating clean and user-friendly interfaces using HTML, CSS, and python.
-      My goal is to transform creative ideas into beautiful and functional digital experiences.
-    </p>
+      
+
+  <section id="quiz" class="quiz">
+    <h2>AI Quiz</h2>
+    <div class="question" id="question">Loading question...</div>
+    <div class="option" onclick="selectOption(0)" id="opt0"></div>
+    <div class="option" onclick="selectOption(1)" id="opt1"></div>
+    <div class="option" onclick="selectOption(2)" id="opt2"></div>
+    <div class="option" onclick="selectOption(3)" id="opt3"></div>
+    <button onclick="submitQuiz()">Submit</button>
+    <p id="result"></p>
   </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="projects">
-    <h2>Projects</h2>
-    <div class="projects-container">
-      <div class="project">
-        <h3>Personal Portfolio</h3>
-        <p>A responsive portfolio website showcasing my skills and work using HTML and CSS.</p>
-      </div>
-      <div class="project">
-        <h3>online quiz application using python flask</h3>
-        <p>the online quiz application using pytho flask is designed to make leaning more engaging and efficient.</p>
-      </div>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="skills">
-    <h2>Skills</h2>
-    <div class="skills-list">
-      <span class="skill">HTML</span>
-      <span class="skill">CSS</span>
-      <span class="skill">python</span>
-      <span class="skill">Responsive Design</span>
-      <span class="skill">UI/UX Basics</span>
-      <span class="skill">flask module</span>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="contact">
-    <h2>Contact</h2>
-    <p>Interested in working together? Let’s connect!</p>
-    <p>Email: <strong>varshadubey@gmail.com</strong></p>
-    <a href="mailto:varshadubey@gmail.com">Send a Message</a>
-  </section>
-
-  <!-- Footer -->
   <footer>
-    <p>© 2025 Varsha Dubey | All Rights Reserved</p>
+    &copy; 2025 AI Quiz App | Developed for Educational Purposes
   </footer>
+
+  <script>
+    const quizData = [
+      {
+        question: "Who is known as the father of Artificial Intelligence?",
+        options: ["Alan Turing", "John McCarthy", "Geoffrey Hinton", "Andrew Ng"],
+        correct: 1
+      },
+      {
+        question: "Which of the following is a type of AI?",
+        options: ["Narrow AI", "Wide AI", "Smart AI", "Clever AI"],
+        correct: 0
+      },
+      {
+        question: "Which language is most commonly used for AI?",
+        options: ["Python", "C", "Java", "HTML"],
+        correct: 0
+      }
+    ];
+
+    let current = 0;
+    let score = 0;
+    let selected = -1;
+
+    function loadQuestion() {
+      const q = quizData[current];
+      document.getElementById("question").textContent = q.question;
+      q.options.forEach((opt, i) => {
+        document.getElementById(`opt${i}`).textContent = opt;
+      });
+      selected = -1;
+    }
+
+    function selectOption(index) {
+      selected = index;
+      for (let i = 0; i < 4; i++) {
+        document.getElementById(`opt${i}`).style.backgroundColor = i === index ? '#00f2fe' : '#333';
+        document.getElementById(`opt${i}`).style.color = i === index ? '#000' : '#fff';
+      }
+    }
+
+    function submitQuiz() {
+      if (selected === -1) {
+        alert("Please select an option.");
+        return;
+      }
+      if (selected === quizData[current].correct) score++;
+      current++;
+      if (current < quizData.length) {
+        loadQuestion();
+      } else {
+        document.getElementById("result").textContent = `You scored ${score} out of ${quizData.length}!`;
+      }
+    }
+
+    loadQuestion();
+  </script>
 </body>
 </html>
